@@ -1,0 +1,281 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:linear-gradient(-45deg,#0f172a,#1e3a8a,#2563eb,#7c3aed);
+    background-size:400% 400%;
+    animation:bgmove 10s ease infinite;
+    min-height:100vh;
+    color:white;
+}
+@keyframes bgmove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+header{
+    text-align:center;
+    padding:50px 20px;
+}
+
+header h1{
+    font-size:55px;
+    font-weight:800;
+    letter-spacing:1px;
+    text-shadow:0 0 20px rgba(0,229,255,.5);
+}
+
+header p{
+    font-size:20px;
+    color:#dbeafe;
+    margin-top:10px;
+}
+
+.container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    padding:20px;
+}
+
+.card{
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(15px);
+    color:white;
+    width:320px;
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+    border:1px solid rgba(255,255,255,.2);
+    box-shadow:0 8px 30px rgba(0,0,0,.3);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-12px) scale(1.03);
+    box-shadow:0 0 25px #00E5FF;
+}
+input{
+    width:100%;
+    padding:12px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    font-size:16px;
+}
+
+button{
+    background:linear-gradient(135deg,#00E5FF,#7C3AED);
+    color:white;
+    border:none;
+    padding:12px 24px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 20px #00E5FF;
+}
+
+h2{
+    margin-bottom:15px;
+}
+
+h3{
+    margin-top:15px;
+    color:#0a7a2f;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    color:white;
+    margin-top:20px;
+}
+.team{
+    margin-top:15px;
+    font-size:18px;
+    color:#00E5FF;
+    font-weight:600;
+}
+
+.card h2{
+    color:#00E5FF;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#e5e7eb;
+    line-height:1.6;
+}
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:24px;
+    font-weight:bold;
+    color:#00E5FF;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#00E5FF;
+}
+@media(max-width:768px){
+
+.navbar{
+    flex-direction:column;
+    gap:15px;
+}
+
+.nav-links{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+header h1{
+    font-size:32px;
+}
+
+.card{
+    width:90%;
+}
+
+}
+.icon{
+
+width:90px;
+height:90px;
+
+margin:0 auto 20px;
+
+border-radius:50%;
+
+background:linear-gradient(135deg,#00E5FF,#7C3AED);
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:38px;
+
+color:white;
+
+box-shadow:0 0 25px rgba(0,229,255,.5);
+
+transition:.4s;
+
+}
+
+.card:hover .icon{
+
+transform:rotate(360deg) scale(1.1);
+
+}
+
+.card button{
+
+margin-top:20px;
+
+width:100%;
+
+}
+.bg-animation{
+    position:fixed;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    z-index:-1;
+    top:0;
+    left:0;
+}
+
+.bg-animation span{
+    position:absolute;
+    display:block;
+    width:25px;
+    height:25px;
+    background:rgba(0,229,255,.25);
+    border-radius:50%;
+    animation:float 18s linear infinite;
+}
+
+.bg-animation span:nth-child(1){
+    left:10%;
+    animation-duration:15s;
+}
+
+.bg-animation span:nth-child(2){
+    left:30%;
+    width:40px;
+    height:40px;
+    animation-duration:20s;
+}
+
+.bg-animation span:nth-child(3){
+    left:55%;
+    animation-duration:18s;
+}
+
+.bg-animation span:nth-child(4){
+    left:75%;
+    width:35px;
+    height:35px;
+    animation-duration:22s;
+}
+
+.bg-animation span:nth-child(5){
+    left:90%;
+    animation-duration:17s;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(100vh) scale(0);
+        opacity:0;
+    }
+
+    30%{
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(-120px) scale(1.5);
+        opacity:0;
+    }
+}
